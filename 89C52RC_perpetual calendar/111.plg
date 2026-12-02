@@ -1,0 +1,19 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Project:</h2>
+C:\Users\12397\Desktop\89C52RC_perpetual calendar\111.uvproj
+Project File Date:  12/01/2026
+
+<h2>Output:</h2>
+Build target 'Target 1'
+compiling main.c...
+MAIN.C(287): error C141: syntax error near 'void'
+Target not created
+Build target 'Target 1'
+compiling main.c...
+linking...
+Program Size: data=71.0 xdata=0 code=2368
+creating hex file from "111"...
+"111" - 0 Error(s), 0 Warning(s).
